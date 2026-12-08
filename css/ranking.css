@@ -1,0 +1,21 @@
+/* =============================================================================
+   ranking.css — ranking, pódio em card, posição do usuário
+   ============================================================================= */
+.podium-card { padding: 30px 20px 0; overflow: hidden; background: linear-gradient(180deg, rgba(47, 91, 255, .18), transparent 70%), var(--surface); }
+.me-rank { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; border-color: var(--brand); box-shadow: var(--glow); }
+.me-rank-pos { font-size: 1.6rem; font-weight: 800; }
+.me-rank-stats { display: flex; gap: 24px; }
+.me-rank-stats div { display: flex; flex-direction: column; align-items: center; }
+.me-rank-stats strong { font-size: 1.2rem; }
+.me-rank-stats span { font-size: .75rem; color: var(--muted); }
+.rank-pos { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: var(--surface-3); font-weight: 800; }
+.rank-1 { background: linear-gradient(135deg, #ffd56b, #f59e0b); color: #3a2500; }
+.rank-2 { background: linear-gradient(135deg, #e6e9f5, #a9b0cc); color: #222; }
+.rank-3 { background: linear-gradient(135deg, #f0b98a, #c2703a); color: #2b1300; }
+.acc-cell { display: inline-flex; align-items: center; gap: 8px; }
+.acc-bar { width: 70px; height: 6px; border-radius: 99px; background: var(--surface-3); overflow: hidden; display: inline-block; }
+.acc-bar i { display: block; height: 100%; background: var(--grad); border-radius: 99px; }
+.selected-quiz { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; border-color: var(--brand); }
+.solo-progress { height: 5px; background: var(--surface-2); }
+.solo-progress span { display: block; height: 100%; width: 0; background: var(--grad); transition: width .5s var(--ease); }
+@media (max-width: 560px) { .me-rank-stats { width: 100%; justify-content: space-around; } }
