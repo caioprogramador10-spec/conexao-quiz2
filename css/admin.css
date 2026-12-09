@@ -1,0 +1,16 @@
+/* =============================================================================
+   admin.css — painel administrativo
+   ============================================================================= */
+.admin-tabs .tab { display: inline-flex; align-items: center; gap: 6px; }
+.select-sm { padding: 6px 10px; border-radius: 9px; font-size: .85rem; width: auto; }
+.bar-chart { display: flex; align-items: flex-end; gap: 6px; height: 200px; padding-top: 18px; }
+.bar-col { flex: 1; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 4px; }
+.bar { width: 100%; max-width: 28px; min-height: 2px; border-radius: 6px 6px 2px 2px; background: var(--brand); transition: height .6s var(--ease); }
+.bar-col:hover .bar { background: var(--brand-3); }
+.bar-val { font-size: .7rem; color: var(--text-2); font-weight: 700; min-height: 1em; }
+.bar-label { font-size: .65rem; color: var(--muted); }
+.domain-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.domain-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border); }
+.domain-list li .mono { flex: 1; }
+.text-danger { color: var(--danger); }
+.text-danger:hover:not(:disabled) { background: rgba(244, 63, 94, .12); }
